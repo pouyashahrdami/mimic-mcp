@@ -322,6 +322,10 @@ Growing as real reference reels hit it. Issues and PRs welcome — the `presets/
 - [SECURITY.md](SECURITY.md) — reporting vulnerabilities and the trust model.
 - [AGENTS.md](AGENTS.md) — rules for AI agents working on this repo.
 
+## Author
+
+Made by [Pouya Shahrdami](https://pouyashahrdami.com). More about this project: [pouyashahrdami.com/projects/mimic-mcp](https://pouyashahrdami.com/projects/mimic-mcp).
+
 ## License
 
 MIT
